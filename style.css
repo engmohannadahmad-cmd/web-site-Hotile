@@ -1,0 +1,312 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    padding: 0;
+    margin: 0;
+}
+button{
+    border: 0;
+}
+ 
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+#mainHeader {
+    background: #333;
+}
+
+#mainHeader .container{
+display: flex;
+justify-content: space-between;
+align-items: center;
+height: 80px ;
+padding: 10px 40px;
+background: #333;
+color: #ffffff;
+text-decoration: none;
+}
+.logo h1 {
+    text-transform: uppercase;
+    color: #ffffff;
+}
+nav ul li{
+    color: #fff;
+    font-size: 30px;
+    display:inline-block;
+    padding: 0 30px;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+}
+.active{
+    background-color: #808080;
+    color: #ffa500;
+}
+
+#hero {
+background-image: url(../assests/images/background.jpeg);
+background-repeat: no-repeat;
+height: 100vh;
+background-size: cover;
+background-position: center;
+align-items: center;
+font-weight: bold;
+padding-top: 300px;
+text-align: center;
+}
+#hero h2 {
+    color: white;
+    text-transform: capitalize;
+    font-size: 40px;
+  margin-top: 0;
+    font-weight:bold;
+}
+#hero h2 span {
+    color: #ffa500;
+}
+#hero p {
+color: white;
+font-size: 20px;
+margin-bottom: 20px;
+}
+#hero button{
+    color:#101010;
+    background-color: #fdfafa;
+    padding: 12px 25px ;
+    border-radius: 3px ;
+   text-decoration: none;   
+}
+#history {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+}
+#history div {
+    width: calc(100%/2);
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+#history .rDiv {
+    background-color: #656464;
+}
+#history .lDiv   {
+    height: 100%;
+    width: 50%;
+    background-image: url(../assests/images/place.jpeg);
+     object-fit: cover;
+     display: flex;
+     background-size: cover;
+     background-position: center;
+     align-items: center;
+}
+
+#history .rDiv h2 {
+    color: white;
+    text-transform: capitalize;
+    font-size: 40px;
+    word-spacing: 2px ;
+    font-weight:bold;
+}
+#history .rDiv h2 span {
+    color: #ffa500;
+}
+#history .rDiv p {
+color: white;
+font-size: 20px;
+padding: 0 100px;
+line-height: 30px;
+
+}
+#history .rDiv button{
+    color:#333;
+    background-color: #ffffff;
+    padding: 12px 25px ;
+    border-radius: 3px ;
+   text-decoration: none; 
+   font-size: 16px;
+   
+}
+#services .container{
+    display: flex;
+}
+#services .container div{
+    width: calc(100% /3 );
+
+}
+#services .meals {
+    background-color: #ffa500;
+}
+#services .container i{
+    color: #0a0a0a;
+    font-size: 40px;
+    margin-bottom: 10px;
+    padding-top: 30px ;
+    margin-left: 180px ;
+    display: flex;
+
+}
+
+#services .container div h3{
+    color: #252424;
+    text-transform: capitalize;
+    font-size: 25px;
+    word-spacing: 2px ;
+    text-align: center;
+    font-weight:bold;
+}
+#services .container div p{
+    color:#000000;
+    font-size: 15px;
+    word-spacing: 2px ;
+    text-align: center;
+}
+#mainFooter {
+    color: #ffffff;
+    background-color: #4b4b4b;
+    display: flex;
+    justify-content: center;
+}
+/* About page */
+#aboutHotel .container{
+    display: flex;
+}
+
+#aboutHotel .container .title h2 { 
+    color: #0b0b0b;
+    text-transform: capitalize;
+    font-size: 40px;
+    font-weight:bold;
+}
+
+#aboutHotel .container .title span {
+    color: #ffa500;
+}
+#aboutHotel .container .title p {
+color: #050505;
+font-size: 22px;
+margin-bottom: 40px;
+}
+#aboutHotel .container img {
+height: 250px;
+width: 250px ;
+border-radius: 50%;
+margin: 20px 0px 20px 50px;
+}
+#opinion {
+    background-image: url(../assests/images/hotel2.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 80px 0 ;
+    display: flex;
+    
+}
+#opinion .container  {
+width: 80%;
+margin: auto;
+}
+#opinion .container h2{
+    color: #050505;
+    text-transform: capitalize;
+    font-size: 50px;
+    word-spacing: 2px ;
+    text-align: center;
+    font-weight:bold;
+    margin-bottom: 60px;
+}
+#opinion  .guestSay{
+    display: flex;
+    align-items: center;
+    background-color: #f7b450;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+#opinion  .container img {
+height: 200px;
+width: 200px;
+border-radius: 50%;
+object-fit: cover;
+
+
+}
+#opinion  .container p {
+    font-size: 20px;
+    line-height: 1.6;
+    margin: 0 0 0 50px;
+    font-weight: bold;
+}
+#contact{
+    margin-left: 20px;
+}
+#contact h1 {
+    text-transform: capitalize;
+    color: #0a0a0a;
+    font-weight: bold;
+}
+#contact h1 span{
+    color: #f7b450;
+}
+#contact label{
+    font-size: 20px;
+    font-weight: bold;
+}
+#contact input{
+    width: 1480px;
+    height: 30px;
+}
+
+#contact button{
+    background-color: #252424;
+    font-size: 20px;
+    color: #fdfafa;
+    padding: 12px 25px ;
+    border-radius: 3px ;
+    text-decoration: none; 
+
+}
+#information {
+    background-color: #333;
+}
+#information .container{
+    display: flex;
+}
+#information .container div{
+    width: calc(100% /3 );
+
+}
+#information .container i{
+    color: #fdfcfc;
+    font-size: 40px;
+    margin-bottom: 10px;
+    padding-top: 30px ;
+    margin-left: 180px ;
+    display: flex;
+
+}
+
+#information .container div h3{
+    color: #ffffff;
+    text-transform: capitalize;
+    font-size: 25px;
+    word-spacing: 2px ;
+    text-align: center;
+    font-weight:bold;
+}
+#information .container div p{
+    color:#faf8f8;
+    font-size: 15px;
+    word-spacing: 2px ;
+    text-align: center;
+}
+
+
+
+
+
+ 
